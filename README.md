@@ -2,6 +2,8 @@
 
 **Black-box LLM verification through hyperdimensional behavioral fingerprints.**
 
+> **Status: 2025 research record (archived).** The behavioral-identity line continues in [MeasuringAGI](https://github.com/rohanvinaik/MeasuringAGI).
+
 Implementation of *"Shaking the Black Box: Behavioral Holography and Variance-Mediated Structural Inference for Large Language Models"*
 
 ---
@@ -138,11 +140,11 @@ HBT_Paper/
 ## Citation
 
 ```bibtex
-@article{hbt2024,
+@article{hbt2025,
   title={Shaking the Black Box: Behavioral Holography and
          Variance-Mediated Structural Inference for Large Language Models},
-  author={[Authors]},
-  year={2024}
+  author={Vinaik, Rohan},
+  year={2025}
 }
 ```
 
